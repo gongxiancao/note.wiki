@@ -1,6 +1,3 @@
-# checkinlist
-
-## Git setup
 1.add below in ~/.gitconfig
 ```
   [alias]
